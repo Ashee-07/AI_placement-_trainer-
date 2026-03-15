@@ -7,7 +7,7 @@ const getMockUser = (username) => ({
     username: username || 'student',
     basic_profile: {
         full_name: (username || 'student').charAt(0).toUpperCase() + (username || 'student').slice(1),
-        email: `${username || 'student'}@vignan.ac.in`,
+        email: `${username || 'student'}@example.com`,
         student_id: 'VGN' + Math.floor(1000 + Math.random() * 9000),
         department: 'Computer Science',
         year_of_study: 3,

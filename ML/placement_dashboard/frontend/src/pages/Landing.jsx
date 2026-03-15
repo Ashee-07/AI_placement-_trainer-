@@ -44,9 +44,9 @@ const Landing = ({ onLoginClick }) => {
 
         <footer className="pt-24 border-t border-accents-1">
           <div className="flex items-center justify-center gap-8 text-sm text-accents-4">
-            <span>Powered by MongoDB & Flask</span>
+            <span>AI Placement Trainer</span>
             <span className="w-1 h-1 bg-accents-2 rounded-full"></span>
-            <span>VIMS Portal 2026</span>
+            <span>Pure Frontend Edition 2026</span>
           </div>
         </footer>
       </div>
