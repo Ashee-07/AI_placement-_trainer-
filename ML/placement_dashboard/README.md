@@ -1,55 +1,70 @@
-# 🎓 AI Career Guidance & Placement Portal
+# AI Placement Trainer 🚀
 
-An advanced, end-to-end AI platform for placement preparation. Built with a **React + Vite** frontend, a **Flask REST API** backend, and **MongoDB** for persistent profile tracking.
-
-## 🚀 Overview
-This system provides a premium, metrics-driven dashboard that helps students evaluate their placement readiness. It utilizes **XGBoost ML** for prediction and **NLP** for resume/interview analysis.
+A comprehensive, pure-frontend AI-based placement preparation dashboard designed to help students track their readiness, bridge skill gaps, and excel in interviews.
 
 ## ✨ Core Features
-- **🎯 Placement Predictor:** Dynamic readiness calculation (0-100%) using 5-weight profile analysis and XGBoost probability.
-- **💼 Job Eligibility & Matching:** Real-time matching against curated jobs with automated criterion verification (CGPA/Marks/Skills).
-- **🔍 AI Skill Gap Analysis:** Heatmaps and detailed "Action Plans" for bridging technical and communication weaknesses.
-- **📄 Resume Lab:** NLP-based scoring and deep keyword analysis with actionable improvement feedback.
-- **💻 Practice Hub:** Domain-specific coding problems and situational communication prompts.
-- **🎤 Mock Interviews:** Domain-aware interview simulators with AI-driven scoring.
 
-## 🛠️ Architecture & Setup
+### 1. 🤖 AI Placement Predictor
+Analyzes your academic profile (CGPA, 10th/12th marks) and technical skills to calculate a holistic placement readiness score and predict the likelihood of placement based on historical trends.
 
-### 1. Prerequisites
-- Python 3.9+ 
-- Node.js (Latest LTS)
-- MongoDB instance (Local or Remote Atlas)
+### 2. 📝 Resume Analysis Lab
+Upload your resume (PDF/TXT) for an instant AI-powered technical score. Identifies strengths, weaknesses, and suggests missing skills to make your profile stand out.
 
-### 2. Backend Setup
-```bash
-# Install dependencies
-pip install -r requirements.txt
+### 3. 🎙️ Mock Interview & Communication Trainer
+Practice interview questions across various domains (HR, Technical, Situational). Get immediate AI feedback on your responses, including clarity, technical accuracy, and areas for improvement.
 
-# Run the API server
-python -m backend.app
-```
+### 4. 📈 Dynamic Skill Roadmap
+Get a structured, day-by-day learning plan tailored to your chosen domain (Software Development, Data Science, Web Dev, etc.). Track your progress through coding challenges and projects.
 
-### 3. Frontend Setup
+### 5. 💼 Job Eligibility Matcher
+Browse opportunities and see an instant eligibility match based on your academic and technical profile.
+
+---
+
+## 🛠️ Technology Stack
+
+- **Frontend**: React.js (Vite)
+- **Styling**: Vanilla CSS (Modern, Responsive Design)
+- **Icons**: Lucide-React
+- **Charts**: Recharts
+- **Backend**: *Stateless Client-side Mock API* (No server required! All logic runs in the browser.)
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- [Node.js](https://nodejs.org/) installed on your system.
+
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Ashee-07/AI_placement_trainer.git
+   ```
+2. Navigate to the frontend directory:
+   ```bash
+   cd placement_dashboard/frontend
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+### Running Locally
+You can start the project using the provided batch script or via npm:
+
+**Option 1: Batch Script**
+Run `run_frontend.bat` from the root directory.
+
+**Option 2: NPM**
 ```bash
 cd frontend
-npm install
 npm run dev
 ```
 
-### 4. Training (Optional/Initial)
-```bash
-python -m src.train_model
-```
+The application will be available at `http://localhost:5173`.
 
-## 📂 Project Structure
-- `frontend/`: Premium React + Vite UI components and routes.
-- `backend/`: Flask REST API endpoints and payload management.
-- `src/`: The core "brain" of the app (ML Prediction, Job Matching, NLP, Practice Engines).
-- `data/`: Placement datasets and synthetic training data.
-- `models/`: Serialized scikit-learn/XGBoost model pipelines.
+---
 
-## 📜 Entry Point
-Use the `run_full_stack.bat` script to launch both the backend and frontend simultaneously in a single terminal session.
-
-## 🎓 Project Goal
-To empower students with data-driven insights and AI roadmaps for successful professional placements. 🚀
+## 💡 Pure Frontend Mode
+This project has been migrated to a **purely client-side architecture**. It no longer requires a Python backend or MongoDB connection. All "AI" features are simulated via a high-fidelity mock service in the frontend to ensure instant performance and zero setup hassle.
